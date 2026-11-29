@@ -2,7 +2,6 @@
 
 namespace ErnestDefoe\QuestionOfTheDay;
 
-use Carbon\Carbon;
 use Flarum\Database\AbstractModel;
 use Flarum\User\User;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;

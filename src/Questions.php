@@ -50,6 +50,7 @@ class Questions
             $question->approved_at = Carbon::now();
             $date = Input::date($in['scheduledFor'] ?? null);
             $question->scheduled_for = $date !== null && $date >= $this->day->today() ? $date : null;
+
             return;
         }
 

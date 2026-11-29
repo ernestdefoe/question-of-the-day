@@ -5,10 +5,10 @@ namespace ErnestDefoe\QuestionOfTheDay\Gdpr;
 use ErnestDefoe\QuestionOfTheDay\Answer;
 use ErnestDefoe\QuestionOfTheDay\Question;
 use ErnestDefoe\QuestionOfTheDay\Reaction;
+use ErnestDefoe\QuestionOfTheDay\Rotator;
 use ErnestDefoe\QuestionOfTheDay\Streak;
 use ErnestDefoe\QuestionOfTheDay\Subscription;
 use ErnestDefoe\QuestionOfTheDay\Vote;
-use ErnestDefoe\QuestionOfTheDay\Rotator;
 
 /**
  * Removes a member's part in Question of the Day (account deleted or erased).

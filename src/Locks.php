@@ -3,8 +3,8 @@
 namespace ErnestDefoe\QuestionOfTheDay;
 
 use Closure;
-use Illuminate\Contracts\Cache\LockProvider;
 use Illuminate\Cache\Repository;
+use Illuminate\Contracts\Cache\LockProvider;
 use Illuminate\Contracts\Cache\Repository as Cache;
 
 /**
