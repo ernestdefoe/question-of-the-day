@@ -63,6 +63,6 @@ Answers are only ever sent to members who answered the same question (or to mode
 
 - [Packagist](https://packagist.org/packages/ernestdefoe/question-of-the-day)
 - [GitHub](https://github.com/ernestdefoe/question-of-the-day)
-- [Try it on the showcase forum](https://ernestdefoe.dev/question)
+- [Try it on the showcase forum](https://showcase.ernestdefoe.online/question)
 
 If this extension makes your forum a little busier every day, you can [buy me a coffee](https://buymeacoffee.com/ernestdefoe). ☕
