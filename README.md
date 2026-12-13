@@ -35,11 +35,11 @@ A [Flarum 2](https://flarum.org) extension that gives your forum one question a 
 
 ```sh
 composer require ernestdefoe/question-of-the-day
-php flarum migrate
+php flarum extension:enable ernestdefoe-question-of-the-day
 php flarum cache:clear
 ```
 
-Then enable **Question of the Day** in the admin panel, set your timezone, and add some questions (or the starter pack) from **Question of the Day → Suggest** on the forum.
+Enabling runs the extension's migrations (you can also enable **Question of the Day** in the admin panel instead). Then set your timezone and add some questions (or the starter pack) from **Question of the Day → Suggest** on the forum.
 
 New questions go up when the Flarum scheduler runs (`php flarum schedule:run` every minute from cron). Without a scheduler, the next visit after midnight puts the question up instead; reminders and the daily discussion then follow from your queue worker, or straight away if you have none.
 
