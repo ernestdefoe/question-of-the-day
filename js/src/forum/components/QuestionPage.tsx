@@ -128,8 +128,12 @@ export default class QuestionPage extends Page {
     // Until today's numbers arrive (the queue's count badge widens the row); after that the row is the member's to scroll.
     if (!active || this.tabShown) return;
     if (today.data) this.tabShown = true;
-    const overflow = active.getBoundingClientRect().right - nav.getBoundingClientRect().right;
-    if (overflow > 0) nav.scrollLeft += overflow;
+    // Right-to-left rows overflow on the left, and their scrollLeft runs from 0 down to negative numbers.
+    const rtl = getComputedStyle(nav).direction === 'rtl';
+    const a = active.getBoundingClientRect();
+    const n = nav.getBoundingClientRect();
+    const overflow = rtl ? n.left - a.left : a.right - n.right;
+    if (overflow > 0) nav.scrollLeft += rtl ? -overflow : overflow;
   }
 
   content(): Mithril.Children {

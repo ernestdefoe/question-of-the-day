@@ -55,7 +55,7 @@
 .QotdCard-glow {
   position: absolute;
   top: -120px;
-  right: -80px;
+  inset-inline-end: -80px;
   width: 300px;
   height: 300px;
   border-radius: 50%;
@@ -88,7 +88,7 @@
   font-size: 13px;
 }
 .QotdCard-tools {
-  margin-left: auto;
+  margin-inline-start: auto;
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -188,7 +188,7 @@ textarea.QotdCard-input {
 .QotdCard-lockText {
   min-width: 0;
   .icon {
-    margin-right: 3px;
+    margin-inline-end: 3px;
   }
 }
 .QotdCard-left {
@@ -204,7 +204,7 @@ textarea.QotdCard-input {
   border-radius: 999px;
   font-weight: 700;
   .icon {
-    margin-left: 6px;
+    margin-inline-start: 6px;
   }
 }
 .QotdCard-guest {
@@ -219,7 +219,7 @@ textarea.QotdCard-input {
   color: var(--muted-color);
   font-size: 13px;
   .icon {
-    margin-right: 4px;
+    margin-inline-end: 4px;
   }
 }
 html:not(#x-hi) .QotdCard-note a {
@@ -288,7 +288,7 @@ html:not(#x-hi) .QotdCard-note a {
     box-shadow: 0 0 0 2px var(--qotd-tint, var(--body-bg));
   }
   .QotdFace + .QotdFace {
-    margin-left: -8px;
+    margin-inline-start: -8px;
   }
 }
 html:not(#x-hi) .QotdWho {
@@ -419,7 +419,7 @@ html:not(#x-hi) .QotdWho {
   margin-top: 8px;
 }
 .QotdAnswer-actions {
-  margin-left: auto;
+  margin-inline-start: auto;
   display: inline-flex;
   gap: 10px;
 }
@@ -554,7 +554,7 @@ html:not(#x-hi) .QotdWho {
   border-radius: 14px;
   background: var(--body-bg);
   border: 1px solid var(--control-bg);
-  border-left: 4px solid var(--qotd-gold);
+  border-inline-start: 4px solid var(--qotd-gold);
   color: var(--text-color);
   min-width: 0;
 }
@@ -612,7 +612,7 @@ html:not(#x-hi) .QotdTop-question {
   color: var(--muted-color);
   .icon {
     color: var(--primary-color);
-    margin-right: 2px;
+    margin-inline-end: 2px;
   }
 }
 
@@ -679,7 +679,7 @@ html:not(#x-hi) .QotdTabs-tab {
   background: var(--body-bg);
   border: 1px solid var(--control-bg);
   color: var(--text-color);
-  text-align: left;
+  text-align: start;
   min-width: 0;
 }
 .QotdStat-value {
@@ -880,7 +880,7 @@ html:not(#x-hi) .QotdArchive-link {
   color: var(--heading-color);
 }
 .QotdSection-count {
-  margin-left: 4px;
+  margin-inline-start: 4px;
   padding: 1px 8px;
   border-radius: 999px;
   background: var(--control-bg);
@@ -1101,4 +1101,9 @@ html:not(#x-hi) .QotdArchive-link {
   .QotdHero--placeholder {
     animation: none;
   }
+}
+
+// Back and next arrows follow the reading direction on right-to-left forums.
+:dir(rtl) .QotdCard-cta .fa-arrow-right {
+  transform: scaleX(-1);
 }
